@@ -1,0 +1,19 @@
+name: dask_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - geopandas
+  - shapely
+  - pandas
+  - distributed
+  - planetary-computer
+  - xarray
+  - matplotlib
+  - pystac-client
+  - dask
+  - rasterio
+  - numpy
+  - rioxarray
